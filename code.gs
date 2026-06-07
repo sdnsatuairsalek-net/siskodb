@@ -1,7 +1,7 @@
 // ================== KONFIGURASI ==================
 // Ganti dengan ID Spreadsheet Anda
-var SPREADSHEET_ID = 'silahkan ganti id nya'; 
-var FOLDER_ID = 'silahkan ganti id nya';
+var SPREADSHEET_ID = '1uy1NfFaQlpOoq2F9U3rBWhbhZx7el6FQVqZVnl8pVCk'; 
+var FOLDER_ID = '1SbE0ggJ-OBXfjKI1aT4Rbhm7OkH4b-Tr';
 
 // ================== MAIN FUNCTION ==================
 function doGet(e) {
